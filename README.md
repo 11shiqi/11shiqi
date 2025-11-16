@@ -1,15 +1,10 @@
-<!--
-  王辉 — 炫酷GitHub主页
-  保持技术个性与成长空间，专注后端开发、数据库、智能体仿真 | 可随时扩展新项目
--->
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=0:3A4DDE,100:58E2FF&height=200&section=header&text=王辉%20Hui%20Wang&fontSize=45&desc=后端开发%7C数据库%7C智能体仿真&descAlignY=65" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:3A4DDE,100:5FFBF5&text=王辉%20Hui%20Wang&fontSize=42&fontAlignY=35&desc=后端开发·数据库·智能体仿真·RAG知识库&descSize=24&descAlign=70" />
 </p>
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=11shiqi&theme=onestar&no-bg=true&no-frame=true&row=1&column=5" />
-</div>
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1000&width=500&lines=Backend+Dev+|+Database+|+AI+Multi-agent+Sim;Code+with+Passion+%F0%9F%94%A5;Always+Learning+%F0%9F%8C%9F" />
+</h3>
 
 ## 🧑‍💻 关于我
 <table>
@@ -41,12 +36,19 @@
 ## 🚀 实习&项目经历
 
 ### 智轮科技 | 后端开发实习生（2025.04-至今）
-- ⏩ 参与RAG智能知识库研发，文件解析、知识抽取、超10k文档云端管理
-- 技术栈：<code>Spring Boot, Redis, MinIO, Elasticsearch, WebSocket, MySQL</code>
-- 权限划分架构，双引擎语义检索，文件解析性能优化（90%>业内平均）
-- Redis BitMap + MinIO优化，1GB文件上传解析仅15s，转存只需3s
-- RAG知识库问答，支持多终端个性化检索与Prompt生成
-- 累计答疑1500+次，服务50+成员，满意度90%+
+- 项⽬背景：参与⼤连海事⼤学与航天七院等单位合作的RAG智能知识库项⽬，负责⽂件上传解析、知识库检索与智能问
+答等核⼼功能，解决传统⽂档管理效率低下的问题。
+- 技术栈：Spring Boot、Redis、MinIO、Elasticsearch、WebSocket、MySQL
+- 核⼼职责：
+  1. 设计基于⻆⾊过滤RBAC的多级权限模型；按 “海事⼤学 / 航天七院 / ⼤连智轮” 组织边界划分权限，既⽀持多单位
+  ⽂档共享，⼜确保指控系统通信协议等敏感信息仅核⼼成员可访问。
+  2. 使⽤ Apache Tika 实现 PDF、Markdown、text 等多格式⽂档解析，兼容性覆盖 90% 以上业务资料。
+  3. 基于 Redis BitMap + MinIO 管理⽂件分⽚状态，实现⼤⽂件分⽚上传与断点续传，1GB ⽂件上传由 15s 优化⾄ 3s。
+  4. 使⽤ Elasticsearch + IK 分词器 对知识库⽂档进⾏索引和向量检索，实现“关键词+语义”的双引擎搜索。
+  5. 设计 RAG 检索增强⽣成流程，通过上下⽂检索优化Prompt⽣成。
+  6. 基于 Redis 实现会话管理，⽀持 7 天对话历史存储。
+- 项⽬成果：系统服务3个研发团队共50+研发⼈员，⽤⼾满意度达90%+，累计上传⽂档 10000+，问答⽇均调⽤量超 1500
+次，显著降低重复沟通与知识查找成本。
 
 ### MyDB —— 手写简易MySQL数据库（2024.06-2024.09）
 - 🛠️ 实现事务、索引结构、WAL机制，支持REDO/UNDO、并发MVCC控制
@@ -106,12 +108,6 @@
 - …可扩展新技术领域
 
 ---
-
-## 📊 活跃 & 成长空间
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=11shiqi&show_icons=true&theme=gruvbox" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=11shiqi&theme=gruvbox" />
-</div>
 <details>
   <summary>🎯 未来的方向/拓展（点击展开）</summary>
   <ul>
